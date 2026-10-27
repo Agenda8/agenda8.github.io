@@ -1,72 +1,48 @@
+# Renda Jian (简韧达) — Academic Homepage
 
-<h1 align="center">
-AcadHomepage
-</h1>
+Personal academic homepage for [Agenda8](https://github.com/Agenda8), based on
+[AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io).
 
-<div align="center">
+Intended website: https://agenda8.github.io/
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+## 发布到 GitHub Pages
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+本仓库使用原模板的 Jekyll 构建方式，无需购买服务器。
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+1. 将个性化文件上传到 `Agenda8/agenda8.github.io` 的 `main` 分支，保持文件夹结构。
+2. 打开仓库 **Settings → Pages**。
+3. **Source** 选择 **Deploy from a branch**。
+4. **Branch** 选择 **main**，目录选择 **/(root)**，点击 **Save**。
+5. 在 **Actions** 查看 `pages build and deployment`。构建成功后访问上述网址。
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+只需修改上述 Pages 设置；无需添加 `.nojekyll`，无需自行创建 `index.html`。
+入口由 `_pages/about.md` 中的 `permalink: /` 生成。
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+## 日常更新
 
-## Quick Start
+| 位置 | 用途 |
+| --- | --- |
+| `_config.yml` | 姓名、学校、邮箱、GitHub 和学术主页链接 |
+| `_pages/about.md` | 介绍、论文、项目、教育和获奖 |
+| `_data/navigation.yml` | 导航菜单与页面锚点 |
+| `images/avatar.jpg` | 头像，已使用本人提供的照片 |
 
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
+正文参照学长主页的组织和表达方式，根据本地简历整理为英文；SpRDA 的题目、作者和 DOI 已与论文首页核对。
+2026 年国家奖学金已按本人最新要求加入；研究兴趣中按本人要求概述 VLA 与 WAM 两个在投方向，并分别标注 ICLR 2027 和 AAAI 2027 under review；未上传在投论文全文。
+未添加未经确认的 Google Scholar、ORCID 或论文代码链接。
+Google Scholar 自动任务已改为手动触发，待填写学术主页后再配置。
 
-## Debug Locally
+本机尚未安装 Ruby/Jekyll；已检查导航、文件引用和模板示例内容，实际 Jekyll 构建需在 GitHub Pages 上验证。
 
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+## Attribution
 
-# Acknowledges
+Based on AcadHomepage by RayeRen, with upstream acknowledgments to
+[Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) and
+[Academic Pages](https://github.com/academicpages/academicpages.github.io).
+The original MIT license is preserved in `LICENSE`.
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+## 本地查看
+
+双击源码文件夹旁的 `本地预览.html`，用浏览器打开。该文件使用当前 Markdown 正文和原模板样式生成，便于离线审阅；最终页面仍由 GitHub Pages 的 Jekyll 构建生成。
+
+最新更新：完整论文列表包含 SpRDA 和 PipeGS（均为 DAC 2026）；精选区仅展示本人一作 SpRDA，配有 `images/sprda.png`（原图为本人提供的 `SpRDA_arch.png` 架构图）。教育栏添加 `images/sjtu.png` 校徽。介绍中链接贺光辉、张宸和吴子涵老师主页，并使用 “I also work closely with ...” 表达合作关系。Skills 栏已删除。

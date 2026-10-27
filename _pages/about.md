@@ -1,58 +1,118 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Renda Jian, master's student at Shanghai Jiao Tong University. Efficient ASIC architecture design and efficient algorithms for embodied artificial intelligence."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<span class="anchor" id="about-me"></span>
 
-<span class='anchor' id='about-me'></span>
+I am currently pursuing a Master's degree in Integrated Circuit Science and Engineering at the School of Integrated Circuits (集成电路学院), Shanghai Jiao Tong University (SJTU), Shanghai, China, under the supervision of [Professor Guanghui He](https://icisee.sjtu.edu.cn/jiaoshiml/heguanghui.html). I also work closely with [Professor Chen Zhang](https://chenzhangsjtu.github.io/) and [Professor Zihan Wu](https://icisee.sjtu.edu.cn/jiaoshiml/3373.html).
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+My current research interests focus on **Efficient ASIC Architecture Design and Efficient Algorithms for Embodied AI**.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+- **Efficient Hardware Accelerators for Embodied AI**
+  - Robotics diffusion models: sparse accelerator with fine-grained caching (DAC 2026).
+  - 3D Gaussian Splatting: hardware acceleration with hierarchical reuse and dynamic partitioning (DAC 2026).
+- **Efficient Algorithms for Embodied AI**
+  - Vision-Language-Action Models (VLA): depth-guided grasp refinement without retraining (ICLR 2027, under review).
+  - World Action Models (WAM): drift-adaptive speculative inference with parallel verification (AAAI 2027, under review).
 
+<span class="anchor" id="news"></span>
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
-# 📝 Publications 
+- *2026.03*: &nbsp;🎉 Our paper **SpRDA** about sparse acceleration for robotics diffusion models is accepted by DAC'26. One co-authored paper **PipeGS** about hardware acceleration for 3D Gaussian Splatting is accepted by DAC'26.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<span class="anchor" id="publications"></span>
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+# 📝 Publications
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+## Selected Publications
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+<div class="paper-box">
+<div class="paper-box-image"><div><div class="badge">DAC 2026</div><a href="images/sprda.png" target="_blank" rel="noopener"><img src="images/sprda.png" alt="SpRDA accelerator architecture: dynamic sparsity-aware matrix array and graph-based vector array" width="100%"></a></div></div>
+<div class="paper-box-text">
+<p><a href="https://doi.org/10.1145/3770743.3804269"><strong>SpRDA: An Efficient Sparse Accelerator for Robotics Diffusion Model</strong></a></p>
+<p><strong>Renda Jian</strong>, Yuzhou Chen, Pan Zhao, Yitian Chen, Zhican Wang, Xueling Wang, Chen Zhang and Guanghui He</p>
+<ul>
+<li>Proposed a fine-grained, difference-aware caching method to exploit redundant computation in robotics diffusion models, achieving over <strong>90% sparsity</strong>.</li>
+<li>Designed a dynamic sparsity-aware matrix processing array and a graph-based vector unit to accelerate both matrix and non-matrix operators.</li>
+<li>Achieved <strong>1.56–2.60× throughput</strong> and <strong>6.45–7.85× energy efficiency</strong> compared with state-of-the-art diffusion accelerators.</li>
+<li>2026 63rd ACM/IEEE Design Automation Conference (DAC)</li>
+</ul>
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+## Full Pub List
+
+- `DAC 2026` [SpRDA: An Efficient Sparse Accelerator for Robotics Diffusion Model](https://doi.org/10.1145/3770743.3804269), **Renda Jian**, Yuzhou Chen, Pan Zhao, Yitian Chen, Zhican Wang, Xueling Wang, Chen Zhang and Guanghui He, in *Proceedings of the 63rd ACM/IEEE Design Automation Conference*, 2026.
+- `DAC 2026` [PipeGS: Unlocking 3DGS Pipeline Parallelism via Hierarchical Reuse and Dynamic Partitioning](https://doi.org/10.1145/3770743.3804263), Xueling Wang, Yuzhou Chen, Zhican Wang, Pan Zhao, **Renda Jian**, Yitian Chen, Chen Zhang, Yang Hu and Guanghui He, in *Proceedings of the 63rd ACM/IEEE Design Automation Conference*, 2026.
+
+<span class="anchor" id="projects"></span>
+
+# 💻 Projects
+
+## A LoongArch-based FPGA System for Handwritten Digit Recognition (Mar. 2024 – Jun. 2024)
+
+National Undergraduate IC Innovation and Entrepreneurship Competition — Loongson Track
+
+- Built a system-on-chip prototype on a domestic FPGA using a LoongArch processor IP for real-time handwritten digit recognition.
+- Responsible for the design and verification of the matrix multiplication accelerator IP.
+
+## A Pipelined CNN Chip (Mar. 2024 – May 2024)
+
+Digital Integrated Circuit Design Course Project
+
+- Designed and implemented a pipelined architecture for a specified CNN workload.
+- Performed logic synthesis and physical implementation using Synopsys DC and ICC, with an evaluated throughput of **422K input feature maps per second**.
+
+## A Five-stage RISC-V Processor (Jun. 2024)
+
+Computer Architecture Course Project
+
+- Implemented a five-stage pipelined processor in Verilog supporting the RV32I instruction set.
+- Optimized the design to handle pipeline hazards.
+
+<span class="anchor" id="awards"></span>
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+
+- *2026.12* **National Scholarship for Master's Students (硕士研究生国家奖学金)** from Shanghai Jiao Tong University.
+- *2024.12* **Jiang Scholarship (蒋氏奖学金)** from Shanghai Jiao Tong University.
+- *2022–2024* **Undergraduate Outstanding Student Scholarship, Class B (本科生B等优秀奖学金)** from Shanghai Jiao Tong University.
+- *2023.12* **National Encouragement Scholarship (国家励志奖学金)** from Shanghai Jiao Tong University.
+- *2022.10* **Merit Student (三好学生)** from Shanghai Jiao Tong University.
+
+<span class="anchor" id="education"></span>
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+<table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<tr>
+<td style="padding:10px;width:15%;vertical-align:middle;"><img src="images/sjtu.png" alt="Shanghai Jiao Tong University emblem" width="150"></td>
+<td style="padding:10px;width:85%;vertical-align:middle;">
+<h2><a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener">SHANGHAI JIAO TONG UNIVERSITY</a></h2>
+Degree: Bachelor<br>
+Period: 2021 – 2025<br>
+Major: Microelectronics Science and Engineering<br>
+<strong>GPA: 3.99/4.30 (ranked 4th out of 76)</strong>
+</td>
+</tr>
+</tbody></table>
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+<table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<tr>
+<td style="padding:10px;width:15%;vertical-align:middle;"><img src="images/sjtu.png" alt="Shanghai Jiao Tong University emblem" width="150"></td>
+<td style="padding:10px;width:85%;vertical-align:middle;">
+<h2><a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener">SHANGHAI JIAO TONG UNIVERSITY</a></h2>
+Degree: Master (in progress)<br>
+Period: 2025 – 2028.03 (expected)<br>
+Major: Integrated Circuit Science and Engineering<br>
+<strong>GPA: 3.9/4.0</strong>
+</td>
+</tr>
+</tbody></table>
