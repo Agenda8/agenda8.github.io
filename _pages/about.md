@@ -19,12 +19,13 @@ My current research interests focus on **Efficient ASIC Architecture Design and 
   - 3D Gaussian Splatting: hardware acceleration with hierarchical reuse and dynamic partitioning (DAC 2026).
 - **Efficient Algorithms for Embodied AI**
   - Vision-Language-Action Models (VLA): depth-guided grasp refinement without retraining (ICLR 2027, under review).
-  - World Action Models (WAM): drift-adaptive speculative inference with parallel verification (AAAI 2027, under review).
+  - World Action Models (WAM): drift-adaptive speculative inference with parallel verification (AAAI 2027, accepted).
 
 <span class="anchor" id="news"></span>
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉 **DASH**, which I co-authored, has been accepted to AAAI 2027.
 - *2026.03*: &nbsp;🎉 Our paper **SpRDA** about sparse acceleration for robotics diffusion models is accepted by DAC'26. One co-authored paper **PipeGS** about hardware acceleration for 3D Gaussian Splatting is accepted by DAC'26.
 
 <span class="anchor" id="publications"></span>
@@ -49,6 +50,7 @@ My current research interests focus on **Efficient ASIC Architecture Design and 
 
 ## Full Pub List
 
+- `AAAI 2027` *DASH: A Training-Free Drift-Adaptive Speculative Inference Framework for World Action Models*, Pan Zhao, George Wang, Jingwu Luo, Yuhao Lei, **Renda Jian**, Zihan Wu, Chen Zhang and Guanghui He. Accepted to the 41st AAAI Conference on Artificial Intelligence.
 - `DAC 2026` [SpRDA: An Efficient Sparse Accelerator for Robotics Diffusion Model](https://doi.org/10.1145/3770743.3804269), **Renda Jian**, Yuzhou Chen, Pan Zhao, Yitian Chen, Zhican Wang, Xueling Wang, Chen Zhang and Guanghui He, in *Proceedings of the 63rd ACM/IEEE Design Automation Conference*, 2026.
 - `DAC 2026` [PipeGS: Unlocking 3DGS Pipeline Parallelism via Hierarchical Reuse and Dynamic Partitioning](https://doi.org/10.1145/3770743.3804263), Xueling Wang, Yuzhou Chen, Zhican Wang, Pan Zhao, **Renda Jian**, Yitian Chen, Chen Zhang, Yang Hu and Guanghui He, in *Proceedings of the 63rd ACM/IEEE Design Automation Conference*, 2026.
 
